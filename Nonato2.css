@@ -1,0 +1,22 @@
+
+.container{
+    text-align: center;
+}
+.overlay-text {
+    background-color: #ffcc00 !important;
+    padding: 20px;
+    border-radius: 10px;
+}
+.nextbttn{
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+body {
+    background-color: #2c3e50 !important; 
+}
